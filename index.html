@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Austin - Clock</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+   <div class="container">
+    <div id="clock">carregando...</div>
+    <div id="day">carregando...</div>
+   </div>
+   <script>
+    setInterval(()=>{
+        const now = new Date();
+        document.getElementById('clock').innerHTML = now.toLocaleTimeString();
+        document.getElementById('day').innerHTML = now.toLocaleDateString();
+    }, 1000);
+   </script>
+</body>
+</html>
